@@ -59,8 +59,9 @@ func _physics_process(delta: float) -> void:
 		jump = jumpType.wall
 		if dir == Vector2.ZERO:
 			#jumpVector = get_wall_normal()
-			jumpVector = (Vector2.UP + get_wall_normal())/1.5
+			#jumpVector = (Vector2.UP + get_wall_normal())/1.5
 			#jumpVector = dir
+			jumpVector = get_local_mouse_position().normalized()*1.5
 		else:
 			#jumpVector = (Vector2.UP + dir)/2
 			#jumpVector = get_wall_normal()
