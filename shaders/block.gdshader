@@ -1,11 +1,11 @@
 shader_type canvas_item;
 
 void vertex() {
-	// Called for every vertex the material is visible on.
+	VERTEX += vec2(cos(TIME), sin(TIME));
 }
 
 void fragment() {
-	COLOR = vec4(0.8,0.4,0.4, 1.0);// Called for every pixel the material is visible on.
+	COLOR = vec4(UV,0.4, 1.0);// Called for every pixel the material is visible on.
 }
 
 //void light() {
